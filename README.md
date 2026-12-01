@@ -1,2 +1,27 @@
-# abap_ecc_s4hana_devs
-The goal of this repository is to store the same development with two solutions, one using NetWeaver (ECC) and the other Eclipe (S/4Hana).
+# SAP ECC Track — Classic ABAP Implementations
+
+This branch contains the **SAP ECC / NetWeaver (Classic ABAP)** implementations of the business requirements showcased in this repository. Each project here has a corresponding modern counterpart in the `s4hana` branch, allowing a direct side-by-side comparison of both paradigms.
+
+## 🎯 Architectural Focus
+
+Projects in this branch follow classic enterprise ABAP best practices, emphasizing clean separation of concerns, explicit transactional integrity, and standard NetWeaver capabilities:
+
+- **Data Dictionary (DDIC):** Custom Domains, Data Elements, Transparent Tables, and Lock Objects (`ENQUEUE`/`DEQUEUE`).
+- **Business Logic (ABAP OO):** Encapsulated global classes separating core business rules and database persistence from the presentation or exposure layer.
+- **Transactional Integrity:** Explicit Logical Unit of Work (LUW) handling with `COMMIT WORK` / `ROLLBACK WORK` and pessimistic locking.
+- **Integration & Exposure:** Pure REST APIs via `SICF` HTTP Handlers (`IF_HTTP_EXTENSION`), JSON serialization (`/UI2/CL_JSON`), RFCs, and BAPIs.
+
+## 📂 Directory Structure
+
+All developments are organized as independent sub-packages and versioned via `abapGit` using `FULL` folder logic:
+
+```text
+ecc/
+├── z_person_api/          # Person Master Data REST API (DDIC + ABAP OO + SICF) | [`go ->`](ecc/z_person_api)         
+└── <next_project>/        # Future classic ABAP implementations
+```
+
+## 👨‍💻 About the Developer
+I am an IT Engineer and Software Developer specializing in SAP ABAP, S/4HANA architecture, and Java. 
+With a robust background integrating cross-border financial systems and ERPs (SAP, Navision, SAGE), I build resilient technical solutions grounded in deep business process understanding.
+[🔗 Connect with me on LinkedIn](https://linkedin.com/in/luispinto82/) | 💻 **GitHub:** [@vorator](https://github.com/vorator)
