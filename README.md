@@ -15,11 +15,11 @@ Projects in this branch follow classic enterprise ABAP best practices, emphasizi
 
 All developments are organized as independent sub-packages and versioned via `abapGit` using `FULL` folder logic:
 
-```text
+
 ecc/
 ├── z_person_api/          # Person Master Data REST API (DDIC + ABAP OO + SICF) | [`go ->`](ecc/z_person_api)         
 └── <next_project>/        # Future classic ABAP implementations
-```
+
 
 ## 👨‍💻 About the Developer
 I am an IT Engineer and Software Developer specializing in SAP ABAP, S/4HANA architecture, and Java. 
