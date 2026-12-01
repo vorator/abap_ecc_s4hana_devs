@@ -1,29 +1,25 @@
-# SAP ABAP: One Requirement, Two Paradigms (ECC vs. S/4HANA)
+# SAP S/4HANA Track — ABAP Cloud & RAP Implementations
 
-This repository showcases side-by-side implementations of the same business requirements across two generations of SAP architecture: **SAP ECC (Classic ABAP)** and **SAP S/4HANA (ABAP Cloud / RAP)**.
+This branch contains the **SAP S/4HANA / ABAP Cloud (RAP)** implementations of the business requirements showcased in this repository. Each project here has a corresponding classic counterpart in the `ecc` branch, allowing a direct side-by-side comparison of both paradigms.
 
-## 🎯 Objective
+## 🎯 Architectural Focus
 
-Enterprise SAP landscapes are in the middle of a major transition—from traditional, monolithic ECC systems to modern, Clean Core S/4HANA architectures. 
+Projects in this branch follow modern **Clean Core** and **ABAP RESTful Application Programming Model (RAP)** best practices, leveraging SAP HANA capabilities and cloud-ready development standards:
 
-The goal of this repository is to demonstrate how identical functional requirements are designed, built, and exposed under both paradigms, highlighting the evolution of:
-- **Data Modeling:** Classic DDIC tables vs. Core Data Services (CDS) & Virtual Data Models (VDM).
-- **Business Logic & Transactional Control:** Procedural/OO ABAP with manual Lock Objects (`ENQUEUE`/`DEQUEUE`) and `COMMIT WORK` vs. Managed/Unmanaged **ABAP RAP** Behavior Definitions.
-- **API Exposure:** Custom `SICF` HTTP Handlers (`IF_HTTP_EXTENSION`) and classic RFC/BAPIs vs. Service Definitions, Service Bindings, and **OData V4**.
-- **Architecture & Extensibility:** Traditional custom developments vs. **Clean Core** principles.
+- **Data Modeling (CDS & VDM):** Core Data Services (CDS) View Entities, Projection Views, and Virtual Data Models pushing data-intensive logic down to the SAP HANA database.
+- **Business Logic (ABAP RAP):** Behavior Definitions (BDEF) and Behavior Implementations (BIMP) using Entity Manipulation Language (EML), validations, determinations, and actions.
+- **Transactional Integrity:** Managed and Unmanaged RAP transactional lifecycles, optimistic concurrency control (ETags), lock master definitions, and optional Draft handling.
+- **Integration & Exposure:** Protocol-agnostic Service Definitions and Service Bindings exposing **OData V4** (Web APIs and Fiori Elements UIs) without manual HTTP/JSON parsing.
 
-## 📂 Repository Structure
+## 📂 Directory Structure
 
-Each project is implemented independently in both environments and versioned via `abapGit` using `FULL` folder logic:
+All developments are organized as independent sub-packages and versioned via `abapGit` using `FULL` folder logic:
 
-```text
-.
-├── ecc/            # Classic ABAP implementations (SAP NetWeaver / ECC)
-│   └── client_API           
-│
-└── s4hana/         # Modern ABAP Cloud / RAP implementations (SAP S/4HANA / BTP)
-    └── client_API      
-```
+hana/
+| # | Project Name | Description | Readme | Folder |
+|---|--------------|-------------|--------|--------|           
+| 1 | person_api/ | Person Master Data REST API (...) | [`README`](...) | [`go ->`](...) |         
+| 2 | <next_project>/ | ... | | README | go -> |
 
 ## 👨‍💻 About the Developer
 I am an IT Engineer and Software Developer specializing in SAP ABAP, S/4HANA architecture, and Java. 
