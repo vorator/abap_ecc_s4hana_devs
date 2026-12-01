@@ -18,7 +18,8 @@ ecc/
 | # | Project Name | Description | Readme | Folder |
 |---|--------------|-------------|--------|--------|           
 | 1 | z_person_api/ | Person Master Data REST API (DDIC + ABAP OO + SICF) | [`README`](ecc/z_person_api/README.md) | [`go ->`](ecc/z_person_api) |         
-| 2 | <next_project>/ | # ... | | README | go -> |
+| 2 | <next_project>/ | ... | [`README`](...) | [`go ->`](...) |
+| 2 | <next_project>/ | ... | [`README`](...) | [`go ->`](...) |
 
 
 ## 👨‍💻 About the Developer
