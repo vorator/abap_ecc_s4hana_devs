@@ -15,10 +15,10 @@ Projects in this branch follow classic enterprise ABAP best practices, emphasizi
 
 All developments are organized as independent sub-packages and versioned via `abapGit` using `FULL` folder logic:
 ecc/
-| # | Project Name | Description | Folder |
-|---|--------------|-------------|--------|           
-| 1 | z_person_api/ | Person Master Data REST API (DDIC + ABAP OO + SICF) | [`go ->`](ecc/z_person_api) |         
-| 2 | <next_project>/ | # ... | go -> |
+| # | Project Name | Description | Readme | Folder |
+|---|--------------|-------------|--------|--------|           
+| 1 | z_person_api/ | Person Master Data REST API (DDIC + ABAP OO + SICF) | [`README`(ecc/z_person_api/README.md)] | [`go ->`](ecc/z_person_api) |         
+| 2 | <next_project>/ | # ... | | README | go -> |
 
 
 ## 👨‍💻 About the Developer
