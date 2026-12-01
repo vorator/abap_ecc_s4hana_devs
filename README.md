@@ -19,7 +19,8 @@ hana/
 | # | Project Name | Description | Readme | Folder |
 |---|--------------|-------------|--------|--------|           
 | 1 | person_api/ | Person Master Data REST API (...) | [`README`](...) | [`go ->`](...) |         
-| 2 | <next_project>/ | ... | | README | go -> |
+| 2 | <next_project>/ | ... | [`README`](...) | [`go ->`](...) |
+| 3 | <next_project>/ | ... | [`README`](...) | [`go ->`](...) |
 
 ## 👨‍💻 About the Developer
 I am an IT Engineer and Software Developer specializing in SAP ABAP, S/4HANA architecture, and Java. 
