@@ -17,8 +17,8 @@ All developments are organized as independent sub-packages and versioned via `ab
 ecc/
 | # | Project Name | Description | Readme | Folder |
 |---|--------------|-------------|--------|--------|           
-| 1 | z_person_api/ | Person Master Data REST API (DDIC + ABAP OO + SICF) | [`README`](ecc/z_person_api/README.md) | [`go ->`](ecc/z_person_api) |         
-| 2 | <next_project>/ | ... | [`README`](...) | [`go ->`](...) |
+| 1 | z_person_api/   | Person Master Data REST API (DDIC + ABAP OO + SICF) | [`README`](ecc/z_person_api/README.md)     | [`go ->`](ecc/z_person_api) |         
+| 2 | z_fx_api_client | Outbound FX Rates REST Client                       | [`README`](ecc/z_fx_api_client/README.md)  | [`go ->`](ecc/z_fx_api_client) |
 | 2 | <next_project>/ | ... | [`README`](...) | [`go ->`](...) |
 
 
