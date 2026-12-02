@@ -1,9 +1,9 @@
 # Outbound FX Rates REST Client (`Z_FX_API_CLIENT`) — SAP ECC / NetWeaver 7.52
 
-## Overview
+## 🎯 Overview
 Outbound integration prototype that consumes daily foreign exchange rates from the public **Frankfurter API v2** (`https://api.frankfurter.dev/v2/rates`), deserializes the JSON payload, validates the entries, and persists historical rates in a custom transparent table with simulation mode and OO ALV reporting.
 
-## Architecture (4 Layers)
+## 🏗️ Architecture (4 Layers)
 1. **Connectivity & Security (`SM59` / `STRUST` / `RZ10`):** Externalizes host, port, and base path via an HTTP RFC destination (`Type G`) over HTTPS (TLS 1.2 + SNI).
 2. **Data Dictionary (`DDIC`):** High-precision decimal domain/element (`DEC 21,9`) to accommodate both high-magnitude fiat currencies and fractional crypto/commodity quotes without overflow or precision loss.
 3. **Outbound HTTP Client (`ZCL_FX_API_CLIENT`):** Encapsulates `CL_HTTP_CLIENT=>CREATE_BY_DESTINATION`, query string construction, HTTP status handling, ICM connection cleanup (`close( )`), and JSON deserialization via `/UI2/CL_JSON`.
@@ -19,7 +19,7 @@ Outbound integration prototype that consumes daily foreign exchange rates from t
 | `ZCL_FX_RATE_MANAGER` | ABAP Class | Business orchestration, simulation mode, and DB persistence |
 | `ZREP_SYNC_FX_RATES` | Executable Report | Selection screen (`P_BASE`, `P_TEST`) and `CL_SALV_TABLE` output |
 
-## Infrastructure Prerequisites (Manual Setup)
+## 🛠️ Infrastructure Prerequisites (Manual Setup)
 Because `SM59`, `STRUST`, and profile parameters are not transported via `abapGit`, replicate the following configuration when deploying to another NetWeaver 7.52 instance:
 
 1. **Instance Profile (`RZ10`):**
@@ -32,6 +32,9 @@ Because `SM59`, `STRUST`, and profile parameters are not transported via `abapGi
    * **Destination:** `Z_FRANKFURTER_API` | **Type:** `G` (HTTP Connection to External Server)
    * **Target Host:** `api.frankfurter.dev` | **Service No.:** `443` | **Path Prefix:** `/v2`
    * **Logon & Security:** SSL `Active`, SSL Certificate `ANONYM SSL Client (Anonymous)`
+
+## 📸 Showcase
+<img width="3840" height="1056" alt="image" src="https://github.com/user-attachments/assets/3e614a55-0253-4b5c-bf42-1f32d1f73ede" />
 
 ## 👨‍💻 About the Developer
 I am an IT Engineer and Software Developer specializing in SAP ABAP, S/4HANA architecture, and Java. 
