@@ -1,4 +1,4 @@
-# Outbound FX Rates REST Client (`Z_FX_API_CLIENT`) — SAP ECC / NetWeaver 7.52
+# Outbound FX Rates REST Client - SAP ECC / NetWeaver 7.52
 
 ## 🎯 Overview
 Outbound integration prototype that consumes daily foreign exchange rates from the public **Frankfurter API v2** (`https://api.frankfurter.dev/v2/rates`), deserializes the JSON payload, validates the entries, and persists historical rates in a custom transparent table with simulation mode and OO ALV reporting.
