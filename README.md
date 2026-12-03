@@ -19,7 +19,7 @@ ecc/
 |---|--------------|-------------|--------|--------|           
 | 1 | z_person_api/   | Person Master Data REST API (DDIC + ABAP OO + SICF) | [`README`](ecc/z_person_api/README.md)     | [`go ->`](ecc/z_person_api) |         
 | 2 | z_fx_api_client | Outbound FX Rates REST Client                       | [`README`](ecc/z_fx_api_client/README.md)  | [`go ->`](ecc/z_fx_api_client) |
-| 2 | <next_project>/ | ... | [`README`](...) | [`go ->`](...) |
+| 2 | z_batch_app_log | Background Batch Processing & Application Logging   | [`README`](ecc/z_batch_app_log/README.md)  | [`go ->`](ecc/z_batch_app_log) |
 
 
 ## 👨‍💻 About the Developer
