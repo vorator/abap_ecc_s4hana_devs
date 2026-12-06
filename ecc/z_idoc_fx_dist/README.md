@@ -1,7 +1,8 @@
 # ALE / IDoc Asynchronous FX Rates Distribution - SAP ECC (Classic ABAP)
 
 ## 🎯 Overview
-End-to-end asynchronous ALE/IDoc integration prototype that distributes multi-currency foreign exchange rates from a headquarters system (`ZTB_FX_RATES`) to a subsidiary (`ZTB_FX_SUBSIDIAR`). Covers custom IDoc design (`WE31` / `WE30` / `WE81` / `WE82`), outbound dispatching via XML File Port (`MASTER_IDOC_DISTRIBUTE` / `WE21` / `AL11`), inbound ALE processing (`BD51` / `WE57` / `WE42` / `WE20`) with atomic validation and idempotent persistence, and full operational error recovery (`WE19` / `WE02` / `BD87`, Status `51` → `69` → `53`).
+End-to-end asynchronous ALE/IDoc integration prototype that distributes multi-currency foreign exchange rates from a headquarters system (`ZTB_FX_RATES`) to a subsidiary (`ZTB_FX_SUBSIDIAR`). 
+Covers custom IDoc design (`WE31` / `WE30` / `WE81` / `WE82`), outbound dispatching via XML File Port (`MASTER_IDOC_DISTRIBUTE` / `WE21` / `AL11`), inbound ALE processing (`BD51` / `WE57` / `WE42` / `WE20`) with atomic validation and idempotent persistence, and full operational error recovery (`WE19` / `WE02` / `BD87`, Status `51` → `69` → `53`).
 
 ## 🏗️ Architecture (4 Layers)
 1. **Custom IDoc Design & Persistence Model (`WE31` / `WE30` / `WE81` / `WE82` / `SE11`):** Defines custom header (`Z1FX_HDR`) and item (`Z1FX_ITEM`) segments, Basic Type `ZFX_RATES_01`, Message Type `ZFX_RATES_MSG`, and the subsidiary transparent table `ZTB_FX_SUBSIDIAR` storing exchange rates with full audit metadata (`IDOC_NUM`, `SENDER_SYS`, `RECEIVED_AT`).
@@ -46,7 +47,16 @@ Because ALE Customizing and Master Data (Logical Systems, Ports, Partner Profile
    - Simulate a business error (e.g., negative `EXCH_RATE`) in `WE19` to trigger Status `51` with segment-level highlighting in `WE02`, edit the segment directly in `WE02` (Status `69`, audit backup `70`), and reprocess via `BD87` to Status `53`.
 
 ## 📸 Showcase
+**Outbound Setup
+<img width="3838" height="1059" alt="image" src="https://github.com/user-attachments/assets/d14997ae-8f20-471d-8884-478f9f290e79" />
 
+**Inbound Setup
+<img width="3840" height="1061" alt="image" src="https://github.com/user-attachments/assets/a0b2e33f-aae8-464e-a488-b57b119c54ae" />
+
+**Control classes and functions
+<img width="3836" height="1059" alt="image" src="https://github.com/user-attachments/assets/cf5673e5-b0fb-4433-b4b0-b081dc4bf88b" />
 
 ## 👨‍💻 About the Developer
-I am an IT Engineer and Software Developer specializing in SAP ABAP, S/4HANA architecture, and Java. With a robust background integrating cross-border financial systems and ERPs (SAP, Navision, SAGE), I build resilient technical solutions grounded in deep business process understanding. 🔗 Connect with me on [LinkedIn](YOUR_LINKEDIN_URL) | 💻 GitHub: [@vorator](https://github.com/vorator)
+I am an IT Engineer and Software Developer specializing in SAP ABAP, S/4HANA architecture, and Java. 
+With a robust background integrating cross-border financial systems and ERPs (SAP, Navision, SAGE), I build resilient technical solutions grounded in deep business process understanding.
+[🔗 Connect with me on LinkedIn](https://linkedin.com/in/luispinto82/) | 💻 **GitHub:** [@vorator](https://github.com/vorator)
