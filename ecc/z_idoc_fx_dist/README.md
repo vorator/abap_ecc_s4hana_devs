@@ -1,4 +1,4 @@
-# ALE / IDoc Asynchronous FX Rates Distribution - SAP ECC / NetWeaver 7.52
+# ALE / IDoc Asynchronous FX Rates Distribution - NetWeaver 7.52
 
 ## 🎯 Overview
 End-to-end asynchronous ALE/IDoc integration prototype that distributes multi-currency foreign exchange rates from a headquarters system (`ZTB_FX_RATES`) to a subsidiary (`ZTB_FX_SUBSIDIAR`). Covers custom IDoc design (`WE31` / `WE30` / `WE81` / `WE82`), outbound dispatching via XML File Port (`MASTER_IDOC_DISTRIBUTE` / `WE21` / `AL11`), inbound ALE processing (`BD51` / `WE57` / `WE42` / `WE20`) with atomic validation and idempotent persistence, and full operational error recovery (`WE19` / `WE02` / `BD87`, Status `51` → `69` → `53`).
