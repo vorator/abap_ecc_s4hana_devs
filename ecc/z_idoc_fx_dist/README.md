@@ -47,13 +47,13 @@ Because ALE Customizing and Master Data (Logical Systems, Ports, Partner Profile
    - Simulate a business error (e.g., negative `EXCH_RATE`) in `WE19` to trigger Status `51` with segment-level highlighting in `WE02`, edit the segment directly in `WE02` (Status `69`, audit backup `70`), and reprocess via `BD87` to Status `53`.
 
 ## 📸 Showcase
-**Outbound Setup
+ - Outbound Setup
 <img width="3838" height="1059" alt="image" src="https://github.com/user-attachments/assets/d14997ae-8f20-471d-8884-478f9f290e79" />
 
-**Inbound Setup
+ - Inbound Setup
 <img width="3840" height="1061" alt="image" src="https://github.com/user-attachments/assets/a0b2e33f-aae8-464e-a488-b57b119c54ae" />
 
-**Control classes and functions
+ - Control classes and functions
 <img width="3836" height="1059" alt="image" src="https://github.com/user-attachments/assets/cf5673e5-b0fb-4433-b4b0-b081dc4bf88b" />
 
 ## 👨‍💻 About the Developer
