@@ -56,6 +56,10 @@ Because ALE Customizing and Master Data (Logical Systems, Ports, Partner Profile
  - Control classes and functions
 <img width="3836" height="1059" alt="image" src="https://github.com/user-attachments/assets/cf5673e5-b0fb-4433-b4b0-b081dc4bf88b" />
 
+- Inbound & Outbound results
+<img width="3840" height="1060" alt="image" src="https://github.com/user-attachments/assets/94c50507-db8e-495c-ae88-9fff139ed392" />
+
+
 ## 👨‍💻 About the Developer
 I am an IT Engineer and Software Developer specializing in SAP ABAP, S/4HANA architecture, and Java. 
 With a robust background integrating cross-border financial systems and ERPs (SAP, Navision, SAGE), I build resilient technical solutions grounded in deep business process understanding.
