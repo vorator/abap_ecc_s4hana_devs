@@ -21,6 +21,7 @@ ecc/
 | 2 | z_fx_api_client | Outbound FX Rates REST Client                       | [`README`](ecc/z_fx_api_client/README.md)  | [`go ->`](ecc/z_fx_api_client) |
 | 3 | z_batch_app_log | Background Batch Processing & Application Logging   | [`README`](ecc/z_batch_app_log/README.md)  | [`go ->`](ecc/z_batch_app_log) |
 | 4 | z_idoc_fx_dist  | ALE / IDoc Asynchronous FX Rates Distribution       | [`README`](ecc/z_idoc_fx_dist/README.md)   | [`go ->`](ecc/z_idoc_fx_dist)  |
+| 5 | z_alv_fx_report | ALV Reporting & Multi-Currency FX Aggregation       | [`README`](ecc/z_alv_fx_report/README.md)  | [`go ->`](ecc/z_alv_fx_report) |
 
 
 ## 👨‍💻 About the Developer
