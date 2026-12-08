@@ -17,11 +17,12 @@ All developments are organized as independent sub-packages and versioned via `ab
 ecc/
 | # | Project Name | Description | Readme | Folder |
 |---|--------------|-------------|--------|--------|           
-| 1 | z_person_api/   | Person Master Data REST API (DDIC + ABAP OO + SICF) | [`README`](ecc/z_person_api/README.md)     | [`go ->`](ecc/z_person_api)    |         
-| 2 | z_fx_api_client | Outbound FX Rates REST Client                       | [`README`](ecc/z_fx_api_client/README.md)  | [`go ->`](ecc/z_fx_api_client) |
-| 3 | z_batch_app_log | Background Batch Processing & Application Logging   | [`README`](ecc/z_batch_app_log/README.md)  | [`go ->`](ecc/z_batch_app_log) |
-| 4 | z_idoc_fx_dist  | ALE / IDoc Asynchronous FX Rates Distribution       | [`README`](ecc/z_idoc_fx_dist/README.md)   | [`go ->`](ecc/z_idoc_fx_dist)  |
-| 5 | z_alv_fx_report | ALV Reporting & Multi-Currency FX Aggregation       | [`README`](ecc/z_alv_fx_report/README.md)  | [`go ->`](ecc/z_alv_fx_report) |
+| 1 | z_person_api/   | Person Master Data REST API (DDIC + ABAP OO + SICF)         | [`README`](ecc/z_person_api/README.md)     | [`go ->`](ecc/z_person_api)    |         
+| 2 | z_fx_api_client | Outbound FX Rates REST Client                               | [`README`](ecc/z_fx_api_client/README.md)  | [`go ->`](ecc/z_fx_api_client) |
+| 3 | z_batch_app_log | Background Batch Processing & Application Logging           | [`README`](ecc/z_batch_app_log/README.md)  | [`go ->`](ecc/z_batch_app_log) |
+| 4 | z_idoc_fx_dist  | ALE / IDoc Asynchronous FX Rates Distribution               | [`README`](ecc/z_idoc_fx_dist/README.md)   | [`go ->`](ecc/z_idoc_fx_dist)  |
+| 5 | z_alv_fx_report | ALV Reporting & Multi-Currency FX Aggregation               | [`README`](ecc/z_alv_fx_report/README.md)  | [`go ->`](ecc/z_alv_fx_report) |
+| 6 | z_order_luw     | Master-Detail Transactional Engine (Locks, SNRO & SAP LUW)  | [`README`](ecc/z_order_luw/README.md)      | [`go ->`](ecc/z_order_luw)     |
 
 
 ## 👨‍💻 About the Developer
