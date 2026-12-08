@@ -1,4 +1,5 @@
-# Background Batch Processing & Application Logging - SAP ECC (Classic ABAP)
+# Background Batch Processing & Application Logging
+@SAP ECC/NetWeaver 7.52
 
 ## 🎯 Overview
 Unattended batch processing prototype that executes multi-currency financial conversions against historical exchange rates (`ZTB_FX_RATES`), isolates item-level validation errors without aborting the batch run, persists structured audit trails in the **Business Application Log (`SLG1`)**, and outputs spool-ready OO ALV reports via **Background Jobs (`SM36` / `SM37`)**.
