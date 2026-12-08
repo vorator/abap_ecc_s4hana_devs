@@ -1,5 +1,5 @@
 # Classic ALV Reporting & Multi-Currency FX Aggregation
-@SAP ECC/NetWeaver 7.52
+# @SAP ECC/NetWeaver 7.52
 
 ## 🎯 Overview
 Analytical reporting prototype built with Classic OO ALV (`CL_SALV_TABLE`) that aggregates multi-currency Accounts Payable invoices (`ZTB_AP_INVOICES`) at the database level, converts total exposure into `EUR` against historical exchange rates (`ZTB_FX_RATES`), flags overdue open items with traffic-light icons and cell-level conditional coloring, and provides vendor-level subtotals, persistent layout variants (`F4`), an executive `TOP_OF_LIST` KPI header, and interactive hotspot drill-down to granular invoice popups.
