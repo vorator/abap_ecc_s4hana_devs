@@ -1,4 +1,5 @@
-# Person Master Data REST API — SAP ECC (Classic ABAP)
+# Person Master Data REST API 
+@SAP ECC/NetWeaver 7.52
 
 A lightweight, pure REST API built on **SAP ECC / NetWeaver (Classic ABAP)** to manage person master data (Tax ID / NIF, first name, last name, address, and contact details).
 
