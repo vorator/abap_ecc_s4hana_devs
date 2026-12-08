@@ -1,4 +1,5 @@
-# Master-Detail Transactional Engine (Locks, SNRO & SAP LUW) - SAP ECC (Classic ABAP)
+# Master-Detail Transactional Engine (Locks, SNRO & SAP LUW) 
+@SAP ECC/NetWeaver 7.52
 
 ## 🎯 Overview
 Classic transactional Master-Detail engine for Purchase Orders built on SAP ECC / NetWeaver 7.52, implementing the core concurrency and persistence safeguards required in enterprise ERP environments—serving as the classic ABAP architectural counterpart to an S/4HANA RAP Business Object (Early/Late Numbering, Lock Master, and Save Sequence). It combines concurrency-safe document numbering (`SNRO`), pessimistic Write Locks (`SE11` Lock Objects / `SM12`), and atomic multi-table persistence via SAP LUW (`IN UPDATE TASK` / `SM13`) with verified `COMMIT WORK AND WAIT` and `ROLLBACK WORK` handling.
