@@ -1,4 +1,5 @@
-# ALE / IDoc Asynchronous FX Rates Distribution - SAP ECC (Classic ABAP)
+# ALE / IDoc Asynchronous FX Rates Distribution
+@SAP ECC/NetWeaver 7.52
 
 ## 🎯 Overview
 End-to-end asynchronous ALE/IDoc integration prototype that distributes multi-currency foreign exchange rates from a headquarters system (`ZTB_FX_RATES`) to a subsidiary (`ZTB_FX_SUBSIDIAR`). 
